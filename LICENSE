@@ -1,5 +1,5 @@
                     THE LICENSE THAT SPOTIFICATED GUY MADE
-                          Version 1.0, 2026 ("TLTSGM")
+                          Version 1.1, 2026 ("TLTSGM")
 
   Copyright (C) 2026 itzdanti and the Spotificated contributors
   <https://github.com/itzdanti/spotificated/graphs/contributors>
@@ -50,7 +50,7 @@ decade.
 
   0. DEFINITIONS.
 
-  "This License" means version 1.0 of The License That Spotificated Guy Made,
+  "This License" means version 1.1 of The License That Spotificated Guy Made,
 including its preamble, its terms and conditions, and its appendix. It does not
 include any later version released by the author, unless a work in question
 expressly opts into that later version.
@@ -86,10 +86,17 @@ machine-oriented representation.
 fashion requiring copyright permission. Modification includes translation,
 adaptation, refactoring, renaming, deleting, adding, reordering, remixing,
 patched-in changes, changes applied at runtime by a wrapper, and changes made by
-a person, a machine, or a person driving a machine. Modification does not
-include making a verbatim copy, and does not include configuring the Program
-through options, environment variables, configuration files, or plugin
-interfaces that the Program itself provides for that purpose.
+a person, a machine, a person driving a machine, a cat, a dog, a pigeon, a
+parrot that has learned to say "git commit", any other living being, and equally
+by any software agent, process, script, or thing that was never alive at all.
+The list in this paragraph is illustrative and not exhaustive. Modification
+occurs regardless of who or what performed it, and whether the change was
+intended, accidental, or the result of a keyboard being left unattended. A
+Modification produced by something that cannot itself hold copyright is still a
+Modification, and still carries the obligations of section 3 for whoever conveys
+it. Modification does not include making a verbatim copy, and does not include
+configuring the Program through options, environment variables, configuration
+files, or plugin interfaces that the Program itself provides for that purpose.
 
   "Modified Version" means the Program, or any part of it, together with any
 Modification.
@@ -259,8 +266,16 @@ grant.
     (l) packaged the Program into a container, installer, or distribution
         medium without changing its code.
 
-  Where a case is not named above, ask whether a human edited the Program. If
-they did, it is a Modified Version. If they did not, it is not.
+  Where a case is not named above, ask a simpler question: did anything edit the
+Program? A person, a machine, an agent, a cat, a bird, an unattended keyboard, a
+stray keystroke, or a thing nobody has thought to give a name to yet. If
+something edited it, it is a Modified Version. If nothing did, it is not. The
+mechanism and the identity of the editor do not change the answer, and neither
+does the editor's capacity to own anything at all.
+
+  A refactor written by an engineer, a rewrite produced by a language model, and
+a stray edit made by a housecat walking across a keyboard are three Modified
+Versions, and all three are treated exactly the same way.
 
   5. CONVEYING THE PROGRAM.
 
@@ -407,8 +422,8 @@ ability to enforce the same provision later.
 
   The author may publish later versions of this License. You may use a later
 version for a work if the work opts into it, or if the work's copyright holder
-says You may. A work released under version 1.0 of this License may be used
-under version 1.0 of this License. That is the default. Nothing forces a work
+says You may. A work released under version 1.1 of this License may be used
+under version 1.1 of this License. That is the default. Nothing forces a work
 forward into a later version, and nothing prevents a copyright holder from
 offering a work under more than one version.
 
@@ -417,7 +432,7 @@ offering a work under more than one version.
   A copyright holder who wishes to release software under this License should
 attach the Copyright Notice and a copy of this License to the work, and should
 state in a prominent place that the work is released under The License That
-Spotificated Guy Made, version 1.0. The appendix below shows the customary way
+Spotificated Guy Made, version 1.1. The appendix below shows the customary way
 to do it.
 
   17. COMPATIBILITY.
@@ -442,6 +457,18 @@ abbreviation is "TLTSGM". The abbreviation exists because spelling "The License
 That Spotificated Guy Made" in a package manifest is a great way to make a
 package manifest unreadable, and readability is, in the end, the thing this
 License is about.
+
+  19. VERSION HISTORY.
+
+  Version 1.0 (2026): the first draft. Written in a single sitting by a person
+who had not slept enough and had read one too many End User License Agreements.
+
+  Version 1.1 (2026): clarified the definition of Modify so that changes made by
+non-human actors, including animals, software agents, and things that were never
+alive at all, are squarely covered, and so that the resulting obligations attach
+to whoever conveys the work rather than to whoever or whatever produced the
+change. Nothing else about the grant changed. If You were relying on version
+1.0, this version is a superset of it and You have lost nothing.
 
 
                         END OF TERMS AND CONDITIONS
@@ -475,7 +502,7 @@ with your own details, and delete the brackets.
       <link to the project's contributor page>
 
       This program is released under The License That Spotificated Guy Made,
-      version 1.0. You may do anything you want with it, provided that you
+      version 1.1. You may do anything you want with it, provided that you
       keep this notice, and that if you modify it you publish your modified
       source. There is no warranty.
 
