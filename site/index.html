@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spotificated - Spotify lyrics, scraped</title>
+<meta name="description" content="Self hosted Spotify lyrics scraper. Point it at a track, album or playlist and get the lyrics Spotify serves, synced where they exist.">
+<meta property="og:title" content="Spotificated">
+<meta property="og:description" content="Self hosted Spotify lyrics scraper. Point it at a track, album or playlist and get the lyrics Spotify serves, synced where they exist.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="spotificated.png">
+<link rel="icon" type="image/png" href="spotificated.png">
+<link rel="apple-touch-icon" href="spotificated.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top">
+    <img class="mark" src="spotificated.png" alt="" width="22" height="22">Spotificated
+  </a>
+  <nav>
+    <a href="#features">features</a>
+    <a href="#how">how it works</a>
+    <a href="#start">quick start</a>
+    <a href="#api">api</a>
+  </nav>
+  <a class="gh" href="https://github.com/itzdanti/spotificated" target="_blank" rel="noopener" aria-label="GitHub repository">
+    <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.81.06 1.23.83 1.23.83.72 1.23 1.88.88 2.34.67.07-.52.28-.88.51-1.08-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>
+  </a>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <h1>Spotify lyrics,<br><span class="accent">scraped.</span></h1>
+  <p class="lede">
+    Point it at a track, album or playlist and get back the lyrics Spotify itself
+    serves, synced where they exist.
+  </p>
+  <div class="cta">
+    <a class="btn primary" href="https://github.com/itzdanti/spotificated" target="_blank" rel="noopener">get the code</a>
+    <a class="btn" href="#start">quick start</a>
+  </div>
+</section>
+
+<section id="features" class="section">
+  <h2>what you get</h2>
+  <div class="grid">
+    <article>
+      <h3>cookie only</h3>
+      <p>A single <code>sp_dc</code> cookie covers search, albums and playlists. Developer app credentials are optional, not required.</p>
+    </article>
+    <article>
+      <h3>synced lyrics</h3>
+      <p>Line timestamps when Spotify has them, plus LRC and plain text exports for anything that wants a file.</p>
+    </article>
+    <article>
+      <h3>anything you throw at it</h3>
+      <p>Track link, album, playlist, bare id, or a search term. It figures out which one you meant.</p>
+    </article>
+    <article>
+      <h3>plain http api</h3>
+      <p>JSON in, JSON out. One endpoint returns a zip of <code>.lrc</code> files when you want a whole album.</p>
+    </article>
+    <article>
+      <h3>rate limiting built in</h3>
+      <p>Per IP, fixed window, tunable. Every response carries the headers, and over the line is a clean 429.</p>
+    </article>
+    <article>
+      <h3>runs anywhere</h3>
+      <p>Vercel function, Render service, Docker image, or a local uvicorn process. Same code either way.</p>
+    </article>
+  </div>
+</section>
+
+<section id="how" class="section">
+  <h2>how it works</h2>
+  <p class="section-lede">Two kinds of Spotify token, and the difference is the whole trick.</p>
+  <ol class="steps">
+    <li>
+      <span class="num">01</span>
+      <div>
+        <h3>trade the cookie for a token</h3>
+        <p>The <code>sp_dc</code> cookie plus a rotating TOTP code buys a short lived web player bearer token from Spotify.</p>
+      </div>
+    </li>
+    <li>
+      <span class="num">02</span>
+      <div>
+        <h3>catalog and lyrics</h3>
+        <p>Search, albums and playlists go through the web player GraphQL API. Lyrics go through the color-lyrics endpoint, which only accepts that web player token.</p>
+      </div>
+    </li>
+    <li>
+      <span class="num">03</span>
+      <div>
+        <h3>optional, the official route</h3>
+        <p>Set developer app credentials and catalog calls switch to the official Web API instead. Whichever wins is controlled by <code>AUTH_PRIORITY</code>.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section id="start" class="section">
+  <h2>quick start</h2>
+  <div class="split">
+    <pre class="code"><code>git clone https://github.com/itzdanti/spotificated
+cd spotificated
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+echo SP_DC=your_cookie &gt; .env
+uvicorn backend.main:app --reload</code></pre>
+    <div class="split-copy">
+      <p>Grab the <code>sp_dc</code> value from DevTools while logged into open.spotify.com, drop it in <code>.env</code>, and you are done.</p>
+      <p>Then open <code>/app</code> for the tool, or <code>/docs</code> for the API reference. Both ship with the app.</p>
+      <p class="muted">Personal use only. It hits undocumented endpoints and sits outside Spotify's terms.</p>
+    </div>
+  </div>
+</section>
+
+<section id="api" class="section">
+  <h2>the api</h2>
+  <table>
+    <thead><tr><th>method</th><th>path</th><th>does</th></tr></thead>
+    <tbody>
+      <tr><td>GET</td><td><code>/api/health</code></td><td>readiness and active auth mode</td></tr>
+      <tr><td>POST</td><td><code>/api/scrape</code></td><td>link, id or search text, returns tracks and lyrics</td></tr>
+      <tr><td>POST</td><td><code>/api/download</code></td><td>same body, returns a zip of <code>.lrc</code> files</td></tr>
+      <tr><td>GET</td><td><code>/api/lyrics/&#123;id&#125;</code></td><td>just the lyrics, json, lrc or text</td></tr>
+      <tr><td>GET</td><td><code>/api/search?q=</code></td><td>track candidates, no lyrics, cheap</td></tr>
+      <tr><td>GET</td><td><code>/api/collection/&#123;kind&#125;/&#123;id&#125;</code></td><td>a whole album or playlist</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">Full reference lives at <code>/docs</code> on any running instance.</p>
+</section>
+
+<section class="section deploy">
+  <h2>ship it</h2>
+  <div class="pills">
+    <span>vercel</span>
+    <span>render</span>
+    <span>docker</span>
+    <span>uvicorn</span>
+  </div>
+  <p class="muted">Custom domains work on both hosts. TLS is automatic.</p>
+  <div class="cta center">
+    <a class="btn primary" href="https://github.com/itzdanti/spotificated" target="_blank" rel="noopener">fork it on github</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-info">
+    <div class="foot-brand"><img class="mark" src="spotificated.png" alt="" width="18" height="18">Spotificated</div>
+    <p>Not affiliated with Spotify. Lyrics belong to their respective rights holders. This project, its maintainers, and any other person associated with it do not earn any money. This project does not claim any rights to any content parsed from Spotify or other platforms.</p>
+    <p>Spotify is a trademark of Spotify AB. All other trademarks belong to their respective owners.</p>
+    <p class="copy">&copy; itzdanti, 2026. The code is open-source.</p>
+  </div>
+  <div class="foot-links">
+    <a href="https://github.com/itzdanti/spotificated" target="_blank" rel="noopener">github</a>
+    <a href="#api">api</a>
+    <a href="#start">install</a>
+  </div>
+</footer>
+
+</body>
+</html>

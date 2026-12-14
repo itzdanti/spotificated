@@ -1,0 +1,14 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{background-color:#0c1410;font-family:'Manrope',sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem 1rem;position:relative;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.main-content{max-width:800px;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.5rem;margin:0 auto;margin-top:-1rem}
+h1{font-family:'Unbounded',sans-serif;font-weight:700;font-size:clamp(2.5rem,10vw,4.5rem);color:#1db954;letter-spacing:-.01em;line-height:1.1;margin:0;word-break:break-word}
+.body-text{font-family:'Manrope',sans-serif;font-weight:500;font-size:clamp(1.1rem,4vw,1.5rem);color:#d6e6dc;line-height:1.5;margin:0;max-width:600px}
+.body-text.secondary{font-weight:500;font-size:clamp(1rem,3.5vw,1.3rem);opacity:.85}
+.links{display:flex;gap:1.75rem;margin-top:.5rem;flex-wrap:wrap;justify-content:center}
+.links a{font-family:'Manrope',sans-serif;font-weight:600;font-size:1.05rem;color:#1db954;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px;transition:border-color .2s ease,color .2s ease}
+.links a:hover{color:#4ede7f;border-color:#4ede7f}
+.github-link{position:fixed;bottom:2rem;left:50%;transform:translateX(-50%);display:inline-flex;align-items:center;justify-content:center;width:3.5rem;height:3.5rem;border-radius:50%;background:transparent;color:#1db954;font-size:2.2rem;transition:color .2s ease,transform .2s ease;text-decoration:none;opacity:.9;z-index:10}
+.github-link:hover{color:#4ede7f;transform:translateX(-50%) scale(1.08);opacity:1}
+.github-link:focus-visible{outline:2px solid #1db954;outline-offset:6px;border-radius:50%}
+.github-link i{font-size:inherit;line-height:1;display:block}
+@media(max-width:480px){body{padding-bottom:5rem}.github-link{bottom:1.25rem;width:3rem;height:3rem;font-size:2rem}}
