@@ -46,12 +46,15 @@ button:disabled{opacity:.5;cursor:progress}
 #toolbar{margin:0 0 14px;display:flex;gap:8px;flex-wrap:wrap}
 footer{border-top:1px solid var(--line);margin-top:44px;padding-top:16px;color:var(--muted);font-size:13px}
 hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+.legal{max-width:800px}
+.legal h2{font-size:1.02rem;border:0;margin:30px 0 6px;padding:0;letter-spacing:0;color:var(--text)}
+.legal p{color:var(--muted);margin:0 0 10px}
 """
 
 NAV = (
     '<nav><span class="brand">Spotificated</span>'
     '<a href="/">Home</a><a href="/app">Lyrics</a><a href="/docs">Docs</a>'
-    '<a href="/api/docs">API</a></nav>'
+    '<a href="/api/docs">API</a><a href="/legal">Legal</a></nav>'
 )
 
 HEAD = (
@@ -319,6 +322,44 @@ FALLBACK_HOME = (
 page, or point <code>HOME_DIR</code> somewhere else. Files in that folder are served from the site root,
 so a stylesheet next to it is just <code>/mainpage.css</code>.</p>
 <p><a href="/app">Open the lyrics tool</a> or read the <a href="/docs">docs</a>.</p>
+</main>
+</body></html>"""
+)
+
+
+LEGAL_HTML = (
+    HEAD
+    + NAV
+    + """
+<main>
+<div class="legal">
+<h1>Legal Notice</h1>
+<p class="muted">Disclaimer.</p>
+
+<h2>1. Non-Affiliation</h2>
+<p>Spotificated, its author, and any associated contributors (collectively, "the Project") are not affiliated with, endorsed by, sponsored by, or officially connected to Spotify AB or any of its subsidiaries or affiliates ("Spotify"). Spotify is a trademark of Spotify AB. All other trademarks belong to their respective owners.</p>
+
+<h2>2. Non-Commercial</h2>
+<p>The Project does not generate revenue. The author earns no money from the Project. There is no monetization, advertising, or commercial use of any kind. It is a free, open-source project.</p>
+
+<h2>3. Content &amp; Rights</h2>
+<p>All lyrics, metadata, and content parsed from Spotify or other platforms remain the property of their respective rights holders. The Project claims no ownership over such content and does not host or distribute it; it merely parses and displays it.</p>
+
+<h2>4. Author Jurisdiction</h2>
+<p>The repository owner and author, itzdanti, is located in the Russian Federation. Nothing in this notice waives any rights, defenses, or objections available under applicable law, including those arising from the author's jurisdiction of residence.</p>
+
+<h2>5. Contributors &amp; Forks</h2>
+<p>Contributors, forks, and downstream users operate independently. No representation is made regarding their jurisdiction, and the author asserts no jurisdictional claims or defenses on their behalf.</p>
+
+<h2>6. No Warranty</h2>
+<p>Provided "as is", without warranty of any kind, express or implied.</p>
+
+<h2>7. Limitation of Liability</h2>
+<p>The author and contributors are not liable for any claims, damages, or liabilities arising from the use of the Project.</p>
+
+<h2>8. Good Faith</h2>
+<p>This Project is maintained in good faith as a non-commercial, open-source effort. Any rights holder with a concern is encouraged to make contact directly before pursuing formal action.</p>
+</div>
 </main>
 </body></html>"""
 )

@@ -13,7 +13,7 @@ from . import __version__
 from .config import cfg
 from .ratelimit import Limiter, client_key
 from .spotify import Spotify, SpotifyError
-from .ui import APP_HTML, FALLBACK_HOME, docs_html
+from .ui import APP_HTML, FALLBACK_HOME, LEGAL_HTML, docs_html
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 HOME_EXTS = {
@@ -218,6 +218,11 @@ async def app_page():
 @app.get("/docs", response_class=HTMLResponse, include_in_schema=False)
 async def docs_page():
     return HTMLResponse(docs_html())
+
+
+@app.get("/legal", response_class=HTMLResponse, include_in_schema=False)
+async def legal_page():
+    return HTMLResponse(LEGAL_HTML)
 
 
 @app.get("/favicon.ico", include_in_schema=False)
