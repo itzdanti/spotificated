@@ -185,7 +185,7 @@ APP_HTML = (
 <div id="status"></div>
 <div id="toolbar"></div>
 <section id="results"></section>
-<footer>Personal use only. Lyrics belong to their rights holders. See <a href="/docs">docs</a>.</footer>
+<footer>GPL-3.0 licensed. Lyrics belong to their rights holders. See <a href="/legal">legal</a>.</footer>
 </main>
 <script>"""
     + APP_JS
@@ -291,7 +291,7 @@ its own.</p>
 <tr><td><code>no_credentials</code></td><td>nothing configured for catalog lookups.</td></tr>
 </table>
 
-<footer>Personal use only. Lyrics belong to their rights holders. Raw OpenAPI schema at
+<footer>GPL-3.0 licensed. Lyrics belong to their rights holders. Raw OpenAPI schema at
 <a href="/api/openapi.json">/api/openapi.json</a>, browsable at <a href="/api/docs">/api/docs</a>.</footer>
 </main>
 </body></html>"""
@@ -339,25 +339,28 @@ LEGAL_HTML = (
 <h2>1. Non-Affiliation</h2>
 <p>Spotificated, its author, and any associated contributors (collectively, "the Project") are not affiliated with, endorsed by, sponsored by, or officially connected to Spotify AB or any of its subsidiaries or affiliates ("Spotify"). Spotify is a trademark of Spotify AB. All other trademarks belong to their respective owners.</p>
 
-<h2>2. Non-Commercial</h2>
-<p>The Project does not generate revenue. The author earns no money from the Project. There is no monetization, advertising, or commercial use of any kind. It is a free, open-source project.</p>
+<h2>2. License</h2>
+<p>The source code is released under the GNU General Public License, version 3.0. That license is the operative grant. It governs your rights to run, study, share, and modify the code, and it expressly permits commercial use. If any statement in this notice can be read as conflicting with that license, or as adding a restriction to it, the license governs. The full text ships in the <code>LICENSE</code> file at the repository root.</p>
 
-<h2>3. Content &amp; Rights</h2>
-<p>All lyrics, metadata, and content parsed from Spotify or other platforms remain the property of their respective rights holders. The Project claims no ownership over such content and does not host or distribute it; it merely parses and displays it.</p>
+<h2>3. Non-Commercial Conduct</h2>
+<p>The Project itself generates no revenue. The author charges nothing, runs no advertising, and earns no money from it. That describes how the Project is funded and maintained. It is a statement about the author's own conduct, not a limitation on you. Because the code is GPL-3.0, you are free to use it commercially, and nothing here adds conditions to that.</p>
 
-<h2>4. Author Jurisdiction</h2>
+<h2>4. Content &amp; Rights</h2>
+<p>All lyrics, metadata, and content parsed from Spotify or other platforms remain the property of their respective rights holders. The Project claims no ownership over such content and does not host or distribute it; it merely parses and displays it. The license above covers the source code only, not any content it retrieves.</p>
+
+<h2>5. Author Jurisdiction</h2>
 <p>The repository owner and author, itzdanti, is located in the Russian Federation. Nothing in this notice waives any rights, defenses, or objections available under applicable law, including those arising from the author's jurisdiction of residence.</p>
 
-<h2>5. Contributors &amp; Forks</h2>
+<h2>6. Contributors &amp; Forks</h2>
 <p>Contributors, forks, and downstream users operate independently. No representation is made regarding their jurisdiction, and the author asserts no jurisdictional claims or defenses on their behalf.</p>
 
-<h2>6. No Warranty</h2>
-<p>Provided "as is", without warranty of any kind, express or implied.</p>
+<h2>7. No Warranty</h2>
+<p>Provided "as is", without warranty of any kind, express or implied. This restates sections 15 and 16 of the license and adds nothing to them.</p>
 
-<h2>7. Limitation of Liability</h2>
-<p>The author and contributors are not liable for any claims, damages, or liabilities arising from the use of the Project.</p>
+<h2>8. Limitation of Liability</h2>
+<p>The author and contributors are not liable for any claims, damages, or liabilities arising from the use of the Project. This restates section 17 of the license and adds nothing to it.</p>
 
-<h2>8. Good Faith</h2>
+<h2>9. Good Faith</h2>
 <p>This Project is maintained in good faith as a non-commercial, open-source effort. Any rights holder with a concern is encouraged to make contact directly before pursuing formal action.</p>
 </div>
 </main>
