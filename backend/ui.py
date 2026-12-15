@@ -185,7 +185,7 @@ APP_HTML = (
 <div id="status"></div>
 <div id="toolbar"></div>
 <section id="results"></section>
-<footer>Licensed under TLTSGM. Lyrics belong to their rights holders. See <a href="/legal">legal</a>.</footer>
+<footer>Licensed under MPL-2.0. Lyrics belong to their rights holders. See <a href="/legal">legal</a>.</footer>
 </main>
 <script>"""
     + APP_JS
@@ -291,7 +291,7 @@ its own.</p>
 <tr><td><code>no_credentials</code></td><td>nothing configured for catalog lookups.</td></tr>
 </table>
 
-<footer>Licensed under TLTSGM. Lyrics belong to their rights holders. Raw OpenAPI schema at
+<footer>Licensed under MPL-2.0. Lyrics belong to their rights holders. Raw OpenAPI schema at
 <a href="/api/openapi.json">/api/openapi.json</a>, browsable at <a href="/api/docs">/api/docs</a>.</footer>
 </main>
 </body></html>"""
@@ -340,7 +340,7 @@ LEGAL_HTML = (
 <p>Spotificated, its author, and any associated contributors (collectively, "the Project") are not affiliated with, endorsed by, sponsored by, or officially connected to Spotify AB or any of its subsidiaries or affiliates ("Spotify"). Spotify is a trademark of Spotify AB. All other trademarks belong to their respective owners.</p>
 
 <h2>2. License</h2>
-<p>The source code is released under The License That Spotificated Guy Made, version 1.1, abbreviated TLTSGM. That license is the operative grant. It lets you do anything you want with the code: run it, study it, share it, modify it, host it, or sell it, commercial use included. It carries exactly two conditions. Keep the copyright notice, under section 3(a). And if you modify the code, publish your modified source, under section 3(c), which section 6 extends to modified versions you let other people reach over a network. If any statement in this notice can be read as conflicting with that license, or as adding a restriction to it, the license governs. The full text ships in the <code>LICENSE</code> file at the repository root.</p>
+<p>The source code is released under the Mozilla Public License, version 2.0, abbreviated MPL-2.0. That license is the operative grant. It lets you use, modify, and distribute the code, including commercially. It is a file level copyleft: covered files stay covered, so if you modify them you must make their source available under the same license, while a larger work that combines them with other code may be licensed on its own terms, per sections 3.1 to 3.3. Keep the notices, per sections 3.1 and 3.4. If any statement in this notice can be read as conflicting with that license, or as adding a restriction to it, the license governs. The full text ships in the <code>LICENSE</code> file at the repository root.</p>
 
 <h2>3. Non-Commercial Conduct</h2>
 <p>The Project itself generates no revenue. The author charges nothing, runs no advertising, and earns no money from it. That describes how the Project is funded and maintained. It is a statement about the author's own conduct, not a limitation on you. The license places no restriction on commercial use, so you are free to use the code commercially, and nothing here adds conditions to that.</p>
@@ -355,10 +355,10 @@ LEGAL_HTML = (
 <p>Contributors, forks, and downstream users operate independently. No representation is made regarding their jurisdiction, and the author asserts no jurisdictional claims or defenses on their behalf.</p>
 
 <h2>7. No Warranty</h2>
-<p>Provided "as is", without warranty of any kind, express or implied. This restates section 8 of the license and adds nothing to it.</p>
+<p>Provided "as is", without warranty of any kind, express or implied. This restates section 6 of the license and adds nothing to it.</p>
 
 <h2>8. Limitation of Liability</h2>
-<p>The author and contributors are not liable for any claims, damages, or liabilities arising from the use of the Project. This restates section 9 of the license and adds nothing to it. Section 10 explains what happens if sections 8 and 9 cannot be given effect as written.</p>
+<p>The author and contributors are not liable for any claims, damages, or liabilities arising from the use of the Project. This restates section 7 of the license and adds nothing to it. Section 9 covers what happens if any part of the license is held to be unenforceable.</p>
 
 <h2>9. Good Faith</h2>
 <p>This Project is maintained in good faith as a non-commercial, open-source effort. Any rights holder with a concern is encouraged to make contact directly before pursuing formal action.</p>

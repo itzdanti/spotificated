@@ -1,513 +1,373 @@
-                    THE LICENSE THAT SPOTIFICATED GUY MADE
-                          Version 1.1, 2026 ("TLTSGM")
-
-  Copyright (C) 2026 itzdanti and the Spotificated contributors
-  <https://github.com/itzdanti/spotificated/graphs/contributors>
-
-  Everyone is permitted to copy and distribute verbatim copies of this license
-document, but changing it is not allowed. You are, however, welcome to use it
-for your own software. Nobody here is going to stop you.
-
-
-                                PREAMBLE
-
-  The licenses that came before this one were written by committees, reviewed by
-lawyers, and translated into forty languages by people with strong opinions.
-This one was written by a guy who wanted to share his Spotify lyrics scraper
-and did not want to read three thousand words of legal prose to do it.
-
-  So here is the deal, in the plainest terms the author could manage. You can do
-whatever you want with the Program. Run it, read it, copy it, learn from it,
-break it, fix it, sell it, print it on a t-shirt, put it in a product, hand it
-to your friends, teach a class with it, feed it to a machine that writes other
-machines. All of that is fine and none of it requires asking.
-
-  There are exactly two things the author asks in return, and they are both
-about keeping the thing alive rather than about controlling it:
-
-    (1) If you change it, publish your changes. Not to the author, not by email,
-        not by carrier pigeon. Publish them, publicly, where anyone can find
-        them. A modified version that nobody can read is a dead end, and the
-        whole point of sharing code is that it does not dead-end.
-
-    (2) Keep the copyright notice and this license attached. Somebody wrote
-        this. Let their name stay on it.
-
-  That is the entire philosophy. Everything that follows is the two points
-above, said again in the formal voice, with definitions, because a license
-without definitions is just a blog post, and a license with definitions is a
-license. If the formal text below ever seems to say something the two points do
-not, the two points win. If it seems to say something you dislike, read it again
-in the plain voice. You are almost certainly allowed to do the thing.
-
-  This document is long on purpose. Long licenses get read. Short ones get
-ignored. If you scrolled straight to the bottom, you are reading the bottom, and
-that is already more diligence than most software licensing receives in a given
-decade.
-
-
-                    TERMS AND CONDITIONS
-
-  0. DEFINITIONS.
-
-  "This License" means version 1.1 of The License That Spotificated Guy Made,
-including its preamble, its terms and conditions, and its appendix. It does not
-include any later version released by the author, unless a work in question
-expressly opts into that later version.
-
-  "The Program" means any work of software, in whole or in part, that is released
-by the copyright holder under this License. The Program includes the original
-source code, any accompanying data files, configuration, assets, documentation,
-and anything else the copyright holder chose to distribute alongside it.
-
-  "The Licensee", "You", and "Your" mean any natural person, corporation,
-partnership, non-profit, government body, household, loose collective of
-enthusiastic strangers, or any other legal or illegal entity that exercises a
-right granted by this License. If you are running the Program on behalf of an
-organization, that organization is also the Licensee. If you are a corporation
-and your subsidiary or contractor runs the Program, both of you are the
-Licensee, and both of you are bound.
-
-  "Source Code" means the preferred form of the work for making modifications to
-it. For code written in a language that is compiled, this means the version a
-human would edit, not the version a machine executes. For code written in a
-language that is interpreted, this means the files a human would edit, and not
-some minified, obfuscated, concatenated, or otherwise mangled derivative of
-them. For a work that is generated, transpiled, bundled, or transpiler-produced,
-this means the input that produced it together with the configuration used to
-produce it, so that a competent person could reproduce the output.
-
-  "Object Code" means any form of the Program that is not Source Code, including
-but not limited to compiled binaries, bytecode, container images, minified
-bundles, transpiled output, embedded firmware images, and any other
-machine-oriented representation.
-
-  "Modify" means to copy from or adapt all or any part of the Program in a
-fashion requiring copyright permission. Modification includes translation,
-adaptation, refactoring, renaming, deleting, adding, reordering, remixing,
-patched-in changes, changes applied at runtime by a wrapper, and changes made by
-a person, a machine, a person driving a machine, a cat, a dog, a pigeon, a
-parrot that has learned to say "git commit", any other living being, and equally
-by any software agent, process, script, or thing that was never alive at all.
-The list in this paragraph is illustrative and not exhaustive. Modification
-occurs regardless of who or what performed it, and whether the change was
-intended, accidental, or the result of a keyboard being left unattended. A
-Modification produced by something that cannot itself hold copyright is still a
-Modification, and still carries the obligations of section 3 for whoever conveys
-it. Modification does not include making a verbatim copy, and does not include
-configuring the Program through options, environment variables, configuration
-files, or plugin interfaces that the Program itself provides for that purpose.
-
-  "Modified Version" means the Program, or any part of it, together with any
-Modification.
+Mozilla Public License Version 2.0
+==================================
+
+1. Definitions
+--------------
+
+1.1. "Contributor"
+    means each individual or legal entity that creates, contributes to
+    the creation of, or owns Covered Software.
+
+1.2. "Contributor Version"
+    means the combination of the Contributions of others (if any) used
+    by a Contributor and that particular Contributor's Contribution.
+
+1.3. "Contribution"
+    means Covered Software of a particular Contributor.
+
+1.4. "Covered Software"
+    means Source Code Form to which the initial Contributor has attached
+    the notice in Exhibit A, the Executable Form of such Source Code
+    Form, and Modifications of such Source Code Form, in each case
+    including portions thereof.
+
+1.5. "Incompatible With Secondary Licenses"
+    means
+
+    (a) that the initial Contributor has attached the notice described
+        in Exhibit B to the Covered Software; or
 
-  "Corresponding Source" means the Source Code of a work, plus all the build
-and installation scripts, interface definition files, schema files, generated
-source that is itself required to build, and any other material needed to
-build, install, and run the work from that Source Code. It does not include
-material that is not a part of the work, including but not limited to system
-libraries, general purpose tools, publicly available compilers and interpreters,
-and dependencies that you obtained under their own separate licenses.
-
-  "Convey" means to distribute, publish, upload, transmit, host, deploy, or
-otherwise make available a work to any other person, whether over a network,
-from a filesystem, on physical media, printed on paper, whispered into a
-telephone, or by any method not yet invented. Merely running the Program for
-your own use is not Conveying. Operating the Program so that other people
-interact with it over a network is covered by section 6 and not by this
-definition.
-
-  "Publish the Source" means to make the Corresponding Source available to the
-public at no charge, at a location that is reasonably discoverable and
-reasonably permanent, in a form that a competent person can download, read,
-build, and verify without requesting your permission, without submitting a form,
-and without contacting any person. A public source code repository satisfies
-this. A price list does not. A private repository does not. A tarball emailed to
-one person does not. A statement that the source "is available upon request"
-does not.
-
-  "Copyright Notice" means the notice beginning "Copyright (C)" appearing near
-the top of the Program, together with the name of the copyright holder, the
-year, and any contributor attribution that the Program carries.
-
-  "Contributor" means any person or entity whose work has been accepted into
-the Program by the copyright holder.
-
-  1. GRANT OF RIGHTS.
+    (b) that the Covered Software was made available under the terms of
+        version 1.1 or earlier of the License, but not also under the
+        terms of a Secondary License.
 
-  Subject to the conditions in section 3 and section 6, the copyright holder
-grants You a worldwide, royalty-free, non-exclusive, irrevocable, perpetual
-license to exercise all rights under copyright law that the copyright holder
-holds in the Program, including but not limited to the rights to:
+1.6. "Executable Form"
+    means any form of the work other than Source Code Form.
 
-    (a) use the Program, for any purpose, including commercial purposes;
+1.7. "Larger Work"
+    means a work that combines Covered Software with other material, in
+    a separate file or files, that is not Covered Software.
 
-    (b) reproduce the Program, in whole or in part, in any medium;
+1.8. "License"
+    means this document.
 
-    (c) study and inspect the Program, and learn from it;
+1.9. "Licensable"
+    means having the right to grant, to the maximum extent possible,
+    whether at the time of the initial grant or subsequently, any and
+    all of the rights conveyed by this License.
 
-    (d) Modify the Program, creating Modified Versions;
+1.10. "Modifications"
+    means any of the following:
 
-    (e) Convey the Program and Modified Versions of it;
+    (a) any file in Source Code Form that results from an addition to,
+        deletion from, or modification of the contents of Covered
+        Software; or
 
-    (f) sublicense the rights granted by this section to other parties;
+    (b) any new file in Source Code Form that contains any Covered
+        Software.
 
-    (g) sell, rent, lease, host, or otherwise commercially exploit the Program;
+1.11. "Patent Claims" of a Contributor
+    means any patent claim(s), including without limitation, method,
+    process, and apparatus claims, in any patent Licensable by such
+    Contributor that would be infringed, but for the grant of the
+    License, by the making, using, selling, offering for sale, having
+    made, import, or transfer of either its Contributions or its
+    Contributor Version.
 
-    (h) charge money for copies of the Program, for support, for hosting, for
-        consulting, for training, for integration work, or for anything else
-        you can think of, and to keep all of that money;
+1.12. "Secondary License"
+    means either the GNU General Public License, Version 2.0, the GNU
+    Lesser General Public License, Version 2.1, the GNU Affero General
+    Public License, Version 3.0, or any later versions of those
+    licenses.
 
-    (i) combine the Program with other works, regardless of the licenses those
-        other works carry, provided you comply with those other licenses;
+1.13. "Source Code Form"
+    means the form of the work preferred for making modifications.
 
-    (j) incorporate the Program into a larger work, including a proprietary one,
-        subject to section 3;
+1.14. "You" (or "Your")
+    means an individual or a legal entity exercising rights under this
+    License. For legal entities, "You" includes any entity that
+    controls, is controlled by, or is under common control with You. For
+    purposes of this definition, "control" means (a) the power, direct
+    or indirect, to cause the direction or management of such entity,
+    whether by contract or otherwise, or (b) ownership of more than
+    fifty percent (50%) of the outstanding shares or beneficial
+    ownership of such entity.
 
-    (k) run the Program in production, for yourself or for others, for profit or
-        for fun, at any scale; and
+2. License Grants and Conditions
+--------------------------------
 
-    (l) have fun with it, which is, frankly, the whole reason it exists.
+2.1. Grants
 
-  The rights granted in this section are granted to You and to every downstream
-recipient of the Program, automatically and without any further action. You may
-not charge a fee for the grant itself, though you may charge for your own copies,
-your own services, and your own labor, as set out in subsection (h).
+Each Contributor hereby grants You a world-wide, royalty-free,
+non-exclusive license:
 
-  2. THE SPIRIT OF THE GRANT.
+(a) under intellectual property rights (other than patent or trademark)
+    Licensable by such Contributor to use, reproduce, make available,
+    modify, display, perform, distribute, and otherwise exploit its
+    Contributions, either on an unmodified basis, with Modifications, or
+    as part of a Larger Work; and
 
-  The author records here, for the record and for the benefit of anyone reading
-this document under duress, that the intent of section 1 is permissive and not
-restrictive. Nothing in this License should be read as forbidding a use that
-section 1 does not expressly name. Uses that the text does not mention are
-allowed. Uses that require a stricter reading of some clause to forbid are
-allowed. Where a clause is ambiguous, resolve it in favor of the Licensee
-doing the thing. This section binds the interpretation of every other section.
+(b) under Patent Claims of such Contributor to make, use, sell, offer
+    for sale, have made, import, and otherwise transfer either its
+    Contributions or its Contributor Version.
 
-  3. CONDITIONS.
+2.2. Effective Date
 
-  The grant in section 1 is subject to the following conditions. These are the
-only conditions in this License, and they are the entire consideration for the
-grant.
+The licenses granted in Section 2.1 with respect to any Contribution
+become effective for each Contribution on the date the Contributor first
+distributes such Contribution.
 
-    (a) PRESERVE THE COPYRIGHT NOTICE. You must retain, in every copy of the
-    Program that You Convey, the Copyright Notice described in section 0, in a
-    place where a reader of the Program would reasonably encounter it. If the
-    Program carries the notice in a file, keep the notice in that file or in a
-    file at least as prominent. If You modify the Program, You must not remove
-    or alter the original Copyright Notice, and You must not claim authorship
-    of the original work.
+2.3. Limitations on Grant Scope
 
-    (b) PRESERVE THIS LICENSE. You must include a copy of this License with every
-    copy of the Program that You Convey. If You Convey only Object Code, You must
-    still include this License in a location that accompanies the Object Code.
+The licenses granted in this Section 2 are the only rights granted under
+this License. No additional rights or licenses will be implied from the
+distribution or licensing of Covered Software under this License.
+Notwithstanding Section 2.1(b) above, no patent license is granted by a
+Contributor:
 
-    (c) PUBLISH MODIFICATIONS. If You Convey a Modified Version, or if You make a
-    Modified Version available for interaction over a network as described in
-    section 6, You must Publish the Source of that Modified Version. The
-    published Corresponding Source must be complete, must be under this License
-    or a license no more restrictive than this License, and must be sufficient
-    for a competent person to build and run the Modified Version.
+(a) for any code that a Contributor has removed from Covered Software;
+    or
 
-    (d) MARK YOUR CHANGES. If You Convey a Modified Version, You must carry
-    prominent notices stating that You changed the Program, and the date of the
-    change. The notice does not need to be elaborate. A changelog entry, a
-    commit history, or a line in a README is enough.
+(b) for infringements caused by: (i) Your and any other third party's
+    modifications of Covered Software, or (ii) the combination of its
+    Contributions with other software (except as part of its Contributor
+    Version); or
 
-    (e) DO NOT ADD RESTRICTIONS. You may not impose any further restriction on
-    the exercise of the rights granted by this License, and You may not impose
-    any condition on any party that this License does not impose. In particular,
-    You may not add a license term that forbids commercial use, forbids
-    redistribution, forbids modification, requires payment for the right to
-    modify, or requires the copyright holder's consent for any use permitted
-    here. Providing a warranty, support, indemnity, or other obligation that You
-    undertake voluntarily is not a further restriction, and You may charge for it.
-
-    (f) NO TRADEMARK RIGHTS. This License grants no rights in the names,
-    logos, trade dress, or trademarks of the copyright holder or of any
-    Contributor, except for the limited purpose of describing the origin of the
-    Program and reproducing the Copyright Notice as required by subsection (a).
-
-  4. WHAT COUNTS AS A MODIFICATION.
-
-  A Modified Version exists when You have done any of the following:
-
-    (a) edited, added to, or deleted from the Source Code;
-
-    (b) translated the Program into another programming language, or rewritten
-        it in the same language;
-
-    (c) applied patches, whether by tool or by hand;
-
-    (d) wrapped the Program in code that alters its behavior, its output, or
-        its interface, in a way that depends on the Program's internals;
-
-    (e) included the Program's Source Code, in whole or in part, inside Your own
-        work; or
-
-    (f) generated a derivative through any automated process.
-
-  A Modified Version does not exist merely because You:
-
-    (g) set configuration options, environment variables, or flags that the
-        Program provides;
-
-    (h) installed a plugin, theme, or template that the Program documents as a
-        supported extension point and that does not alter the Program's own
-        Source Code;
-
-    (i) ran the Program alongside other software;
-
-    (j) called the Program through its documented API, command line, or other
-        public interface;
-
-    (k) built the Program from its Source Code without editing it; or
-
-    (l) packaged the Program into a container, installer, or distribution
-        medium without changing its code.
-
-  Where a case is not named above, ask a simpler question: did anything edit the
-Program? A person, a machine, an agent, a cat, a bird, an unattended keyboard, a
-stray keystroke, or a thing nobody has thought to give a name to yet. If
-something edited it, it is a Modified Version. If nothing did, it is not. The
-mechanism and the identity of the editor do not change the answer, and neither
-does the editor's capacity to own anything at all.
-
-  A refactor written by an engineer, a rewrite produced by a language model, and
-a stray edit made by a housecat walking across a keyboard are three Modified
-Versions, and all three are treated exactly the same way.
-
-  5. CONVEYING THE PROGRAM.
-
-  You may Convey the Program, in Source Code or Object Code, provided that You
-satisfy section 3. Satisfying section 3 is the only requirement. You do not need
-to notify the copyright holder, register anything, obtain permission, send an
-email, or fill out a form. Conveying verbatim copies imposes no obligation to
-Publish the Source, because there is no new source to publish.
-
-  When You Convey Object Code only, and the Program You Convey is a Modified
-Version, section 3(c) still applies: the Corresponding Source must be published,
-even though what You are handing out is a binary.
-
-  You may Convey the Program together with other works, under a single combined
-license, provided that the combined license does not restrict any right granted
-by this License with respect to the Program. If the combined license is more
-restrictive than this License, this License continues to govern the Program
-itself.
-
-  6. NETWORK INTERACTION.
-
-  This section applies when You run a Modified Version on a server, in a
-container, in a cloud service, in a serverless function, on a device that
-others reach over a network, or in any other arrangement where a person other
-than You interacts with the Modified Version over a network.
-
-  When that happens, You must offer those users the Corresponding Source of the
-Modified Version. The offer must be made in a place those users would reasonably
-look, such as a link in the interface, a link in the project's documentation, or
-a machine-readable endpoint. Making the Corresponding Source available to those
-users at no charge is required. Meanwhile, the following is expressly permitted
-and imposes no obligation:
-
-    (a) running an unmodified copy of the Program as a public service, at any
-        scale, for any number of users, for profit or not, with no obligation to
-        publish anything, because there is nothing new to publish;
-
-    (b) running a Modified Version purely for Yourself, privately, with no other
-        person interacting with it, with no obligation to publish anything; and
-
-    (c) running a Modified Version as part of a service, where the Modified
-        Version's Source is published as required, and charging whatever You like
-        for that service.
-
-  7. TERM AND TERMINATION.
-
-  This License is granted in perpetuity. However, the rights granted by this
-License terminate automatically if You fail to comply with any condition of
-section 3 or section 6.
-
-  Termination is not permanent, and the author would rather have You back than
-have You gone. If You cure the violation, Your rights under this License are
-reinstated automatically and permanently, provided that the cure is completed
-within thirty (30) days of the date You became aware of the violation, or within
-thirty (30) days of the date You received notice of it, whichever comes later.
-
-  If the copyright holder notifies You of a violation and You cure it within
-thirty (30) days of that notice, no further action is required and no penalty
-applies. If You have a written agreement with the copyright holder permitting
-something else, that agreement wins.
-
-  Termination of Your rights under this License does not terminate the rights of
-any party who received the Program from You and who is in compliance with this
-License. Those parties remain licensed.
-
-  8. DISCLAIMER OF WARRANTY.
-
-  THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE
-LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING, THE COPYRIGHT HOLDER AND ANY
-CONTRIBUTOR PROVIDE THE PROGRAM "AS IS", WITHOUT WARRANTY OF ANY KIND, WHETHER
-EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING BUT NOT LIMITED TO THE
-WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND
-NON-INFRINGEMENT. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE
-PROGRAM IS WITH YOU. SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF
-ALL NECESSARY SERVICING, REPAIR, OR CORRECTION.
-
-  THE AUTHOR DOES NOT WARRANT THAT THE PROGRAM WILL WORK, WILL CONTINUE TO WORK,
-WILL WORK WITH ANY PARTICULAR SERVICE OR API, WILL REMAIN COMPATIBLE WITH ANY
-THIRD PARTY, WILL RETURN ACCURATE DATA, WILL RETURN ANY DATA AT ALL, OR WILL
-REMAIN AVAILABLE. THIS IS A PERSONAL PROJECT MAINTAINED ON A BEST EFFORT BASIS
-BY A PERSON WHO ALSO HAS A LIFE.
-
-  9. LIMITATION OF LIABILITY.
-
-  TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL THE
-COPYRIGHT HOLDER OR ANY CONTRIBUTOR BE LIABLE TO YOU FOR ANY DAMAGES, INCLUDING
-ANY GENERAL, SPECIAL, INCIDENTAL, INDIRECT, CONSEQUENTIAL, EXEMPLARY, OR
-PUNITIVE DAMAGES, ARISING OUT OF OR RELATING TO THIS LICENSE OR THE PROGRAM,
-WHETHER IN CONTRACT, TORT, STRICT LIABILITY, NEGLIGENCE, OR ANY OTHER THEORY,
-INCLUDING BUT NOT LIMITED TO LOSS OF DATA, LOSS OF PROFITS, LOSS OF GOODWILL,
-WORK STOPPAGE, SERVICE INTERRUPTION, DATA BEING RENDERED INACCURATE, LOSSES
-SUSTAINED BY YOU OR BY THIRD PARTIES, OR A FAILURE OF THE PROGRAM TO OPERATE
-WITH ANY OTHER PROGRAM, EVEN IF THE COPYRIGHT HOLDER OR CONTRIBUTOR HAS BEEN
-ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
-
-  WHERE A JURISDICTION DOES NOT ALLOW THE EXCLUSION OR LIMITATION OF CERTAIN
-DAMAGES, THIS SECTION APPLIES TO THE GREATEST EXTENT THAT JURISDICTION PERMITS,
-AND THE REMAINING LIMITATIONS REMAIN IN FULL FORCE.
-
-  THE TOTAL AGGREGATE LIABILITY OF THE COPYRIGHT HOLDER AND ALL CONTRIBUTORS
-UNDER THIS LICENSE, FOR ALL CLAIMS AND ALL THEORIES COMBINED, SHALL NOT EXCEED
-THE GREATER OF (I) THE AMOUNT YOU PAID THE COPYRIGHT HOLDER FOR THE PROGRAM,
-WHICH IS, IN THE ORDINARY CASE, ZERO, AND (II) ONE HUNDRED UNITED STATES DOLLARS.
-
-  10. INTERPRETATION OF SECTIONS 8 AND 9.
-
-  If the disclaimer of warranty and limitation of liability provided above
-cannot be given local legal effect according to their terms, reviewing courts
-shall apply local law that most closely approximates an absolute waiver of all
-civil liability in connection with the Program, unless a warranty or assumption
-of liability accompanies a copy of the Program in return for a fee.
-
-  11. NO ADDITIONAL OBLIGATIONS.
-
-  Nothing in this License requires You to accept the License. Nothing requires
-You to distribute the Program. Nothing requires You to modify the Program.
-Nothing requires You to pay anything. Nothing requires You to disclose anything
-about Yourself. Nothing requires You to notify anyone of anything, except where
-section 3(c) or section 6 requires You to publish a Modified Version's Source,
-and even then the publication speaks for itself.
-
-  12. ACCEPTANCE.
-
-  You accept this License by exercising any right granted in section 1. Merely
-receiving a copy of the Program does not require acceptance. If You do not wish
-to accept this License, do not exercise any of the rights it grants, which in
-practice means do not use, copy, or distribute the Program.
-
-  13. SEVERABILITY.
-
-  If any provision of this License is held to be unenforceable or invalid under
-applicable law, that provision shall be reformed only to the extent necessary to
-make it enforceable, and if it cannot be reformed, it shall be severed. The
-remaining provisions remain in full force and effect.
-
-  14. NO WAIVER.
-
-  The failure of the copyright holder to enforce any provision of this License
-on any occasion shall not be a waiver of that provision, and shall not be a
-waiver of any other provision. Enforcement of one provision does not waive the
-ability to enforce the same provision later.
-
-  15. LATER VERSIONS.
-
-  The author may publish later versions of this License. You may use a later
-version for a work if the work opts into it, or if the work's copyright holder
-says You may. A work released under version 1.1 of this License may be used
-under version 1.1 of this License. That is the default. Nothing forces a work
-forward into a later version, and nothing prevents a copyright holder from
-offering a work under more than one version.
-
-  16. LICENSING THE PROGRAM UNDER THIS LICENSE.
-
-  A copyright holder who wishes to release software under this License should
-attach the Copyright Notice and a copy of this License to the work, and should
-state in a prominent place that the work is released under The License That
-Spotificated Guy Made, version 1.1. The appendix below shows the customary way
-to do it.
-
-  17. COMPATIBILITY.
-
-  This License is compatible with any license that permits the exercise of the
-rights granted in section 1 without adding conditions that section 3(e)
-forbids. Where a work combines the Program with code under another license, this
-License governs the Program itself and the other license governs the other code,
-and both must be satisfied for their respective portions.
-
-  This License is not the GNU General Public License. It is not the GNU Affero
-General Public License. It is not an OSI-approved license, and it has not been
-reviewed by a lawyer. The author is aware of all three facts, has weighed the
-consequences, and has decided to ship anyway. Anyone who needs a license with
-a longer institutional pedigree is warmly invited to use one instead, and will
-receive no argument.
-
-  18. THE NAME.
-
-  The name of this License is "The License That Spotificated Guy Made". Its
-abbreviation is "TLTSGM". The abbreviation exists because spelling "The License
-That Spotificated Guy Made" in a package manifest is a great way to make a
-package manifest unreadable, and readability is, in the end, the thing this
-License is about.
-
-  19. VERSION HISTORY.
-
-  Version 1.0 (2026): the first draft. Written in a single sitting by a person
-who had not slept enough and had read one too many End User License Agreements.
-
-  Version 1.1 (2026): clarified the definition of Modify so that changes made by
-non-human actors, including animals, software agents, and things that were never
-alive at all, are squarely covered, and so that the resulting obligations attach
-to whoever conveys the work rather than to whoever or whatever produced the
-change. Nothing else about the grant changed. If You were relying on version
-1.0, this version is a superset of it and You have lost nothing.
-
-
-                        END OF TERMS AND CONDITIONS
-
-
-                      PLAIN LANGUAGE SUMMARY, NOT BINDING
-
-  Do anything you want with the Program.
-
-  If you change it, publish your changes.
-
-  Keep the copyright notice.
-
-  There is no warranty. The author is not liable for anything.
-
-  That is the whole license. The section above this one is the real one, and if
-it disagrees with this summary, the section above wins. But it will not disagree
-with this summary, because the author wrote both of them and has no interest in
-the two contradicting each other.
-
-
-                                APPENDIX
-
-              How to Apply This License to Your Own Software
-
-  Attach the following two notices to your work. Replace the bracketed parts
-with your own details, and delete the brackets.
-
-      <one line to give the program's name and a brief idea of what it does.>
-      Copyright (C) <year> <name of author> and the <project> contributors
-      <link to the project's contributor page>
-
-      This program is released under The License That Spotificated Guy Made,
-      version 1.1. You may do anything you want with it, provided that you
-      keep this notice, and that if you modify it you publish your modified
-      source. There is no warranty.
-
-      A copy of the license should accompany this program. If it did not, it
-      is available wherever the original project is published.
-
-  That is everything. There is no signature to collect, no registry to join,
-and no fee to pay. Go build something.
+(c) under Patent Claims infringed by Covered Software in the absence of
+    its Contributions.
+
+This License does not grant any rights in the trademarks, service marks,
+or logos of any Contributor (except as may be necessary to comply with
+the notice requirements in Section 3.4).
+
+2.4. Subsequent Licenses
+
+No Contributor makes additional grants as a result of Your choice to
+distribute the Covered Software under a subsequent version of this
+License (see Section 10.2) or under the terms of a Secondary License (if
+permitted under the terms of Section 3.3).
+
+2.5. Representation
+
+Each Contributor represents that the Contributor believes its
+Contributions are its original creation(s) or it has sufficient rights
+to grant the rights to its Contributions conveyed by this License.
+
+2.6. Fair Use
+
+This License is not intended to limit any rights You have under
+applicable copyright doctrines of fair use, fair dealing, or other
+equivalents.
+
+2.7. Conditions
+
+Sections 3.1, 3.2, 3.3, and 3.4 are conditions of the licenses granted
+in Section 2.1.
+
+3. Responsibilities
+-------------------
+
+3.1. Distribution of Source Form
+
+All distribution of Covered Software in Source Code Form, including any
+Modifications that You create or to which You contribute, must be under
+the terms of this License. You must inform recipients that the Source
+Code Form of the Covered Software is governed by the terms of this
+License, and how they can obtain a copy of this License. You may not
+attempt to alter or restrict the recipients' rights in the Source Code
+Form.
+
+3.2. Distribution of Executable Form
+
+If You distribute Covered Software in Executable Form then:
+
+(a) such Covered Software must also be made available in Source Code
+    Form, as described in Section 3.1, and You must inform recipients of
+    the Executable Form how they can obtain a copy of such Source Code
+    Form by reasonable means in a timely manner, at a charge no more
+    than the cost of distribution to the recipient; and
+
+(b) You may distribute such Executable Form under the terms of this
+    License, or sublicense it under different terms, provided that the
+    license for the Executable Form does not attempt to limit or alter
+    the recipients' rights in the Source Code Form under this License.
+
+3.3. Distribution of a Larger Work
+
+You may create and distribute a Larger Work under terms of Your choice,
+provided that You also comply with the requirements of this License for
+the Covered Software. If the Larger Work is a combination of Covered
+Software with a work governed by one or more Secondary Licenses, and the
+Covered Software is not Incompatible With Secondary Licenses, this
+License permits You to additionally distribute such Covered Software
+under the terms of such Secondary License(s), so that the recipient of
+the Larger Work may, at their option, further distribute the Covered
+Software under the terms of either this License or such Secondary
+License(s).
+
+3.4. Notices
+
+You may not remove or alter the substance of any license notices
+(including copyright notices, patent notices, disclaimers of warranty,
+or limitations of liability) contained within the Source Code Form of
+the Covered Software, except that You may alter any license notices to
+the extent required to remedy known factual inaccuracies.
+
+3.5. Application of Additional Terms
+
+You may choose to offer, and to charge a fee for, warranty, support,
+indemnity or liability obligations to one or more recipients of Covered
+Software. However, You may do so only on Your own behalf, and not on
+behalf of any Contributor. You must make it absolutely clear that any
+such warranty, support, indemnity, or liability obligation is offered by
+You alone, and You hereby agree to indemnify every Contributor for any
+liability incurred by such Contributor as a result of warranty, support,
+indemnity or liability terms You offer. You may include additional
+disclaimers of warranty and limitations of liability specific to any
+jurisdiction.
+
+4. Inability to Comply Due to Statute or Regulation
+---------------------------------------------------
+
+If it is impossible for You to comply with any of the terms of this
+License with respect to some or all of the Covered Software due to
+statute, judicial order, or regulation then You must: (a) comply with
+the terms of this License to the maximum extent possible; and (b)
+describe the limitations and the code they affect. Such description must
+be placed in a text file included with all distributions of the Covered
+Software under this License. Except to the extent prohibited by statute
+or regulation, such description must be sufficiently detailed for a
+recipient of ordinary skill to be able to understand it.
+
+5. Termination
+--------------
+
+5.1. The rights granted under this License will terminate automatically
+if You fail to comply with any of its terms. However, if You become
+compliant, then the rights granted under this License from a particular
+Contributor are reinstated (a) provisionally, unless and until such
+Contributor explicitly and finally terminates Your grants, and (b) on an
+ongoing basis, if such Contributor fails to notify You of the
+non-compliance by some reasonable means prior to 60 days after You have
+come back into compliance. Moreover, Your grants from a particular
+Contributor are reinstated on an ongoing basis if such Contributor
+notifies You of the non-compliance by some reasonable means, this is the
+first time You have received notice of non-compliance with this License
+from such Contributor, and You become compliant prior to 30 days after
+Your receipt of the notice.
+
+5.2. If You initiate litigation against any entity by asserting a patent
+infringement claim (excluding declaratory judgment actions,
+counter-claims, and cross-claims) alleging that a Contributor Version
+directly or indirectly infringes any patent, then the rights granted to
+You by any and all Contributors for the Covered Software under Section
+2.1 of this License shall terminate.
+
+5.3. In the event of termination under Sections 5.1 or 5.2 above, all
+end user license agreements (excluding distributors and resellers) which
+have been validly granted by You or Your distributors under this License
+prior to termination shall survive termination.
+
+************************************************************************
+*                                                                      *
+*  6. Disclaimer of Warranty                                           *
+*  -------------------------                                           *
+*                                                                      *
+*  Covered Software is provided under this License on an "as is"       *
+*  basis, without warranty of any kind, either expressed, implied, or  *
+*  statutory, including, without limitation, warranties that the       *
+*  Covered Software is free of defects, merchantable, fit for a        *
+*  particular purpose or non-infringing. The entire risk as to the     *
+*  quality and performance of the Covered Software is with You.        *
+*  Should any Covered Software prove defective in any respect, You     *
+*  (not any Contributor) assume the cost of any necessary servicing,   *
+*  repair, or correction. This disclaimer of warranty constitutes an   *
+*  essential part of this License. No use of any Covered Software is   *
+*  authorized under this License except under this disclaimer.         *
+*                                                                      *
+************************************************************************
+
+************************************************************************
+*                                                                      *
+*  7. Limitation of Liability                                          *
+*  --------------------------                                          *
+*                                                                      *
+*  Under no circumstances and under no legal theory, whether tort      *
+*  (including negligence), contract, or otherwise, shall any           *
+*  Contributor, or anyone who distributes Covered Software as          *
+*  permitted above, be liable to You for any direct, indirect,         *
+*  special, incidental, or consequential damages of any character      *
+*  including, without limitation, damages for lost profits, loss of    *
+*  goodwill, work stoppage, computer failure or malfunction, or any    *
+*  and all other commercial damages or losses, even if such party      *
+*  shall have been informed of the possibility of such damages. This   *
+*  limitation of liability shall not apply to liability for death or   *
+*  personal injury resulting from such party's negligence to the       *
+*  extent applicable law prohibits such limitation. Some               *
+*  jurisdictions do not allow the exclusion or limitation of           *
+*  incidental or consequential damages, so this exclusion and          *
+*  limitation may not apply to You.                                    *
+*                                                                      *
+************************************************************************
+
+8. Litigation
+-------------
+
+Any litigation relating to this License may be brought only in the
+courts of a jurisdiction where the defendant maintains its principal
+place of business and such litigation shall be governed by laws of that
+jurisdiction, without reference to its conflict-of-law provisions.
+Nothing in this Section shall prevent a party's ability to bring
+cross-claims or counter-claims.
+
+9. Miscellaneous
+----------------
+
+This License represents the complete agreement concerning the subject
+matter hereof. If any provision of this License is held to be
+unenforceable, such provision shall be reformed only to the extent
+necessary to make it enforceable. Any law or regulation which provides
+that the language of a contract shall be construed against the drafter
+shall not be used to construe this License against a Contributor.
+
+10. Versions of the License
+---------------------------
+
+10.1. New Versions
+
+Mozilla Foundation is the license steward. Except as provided in Section
+10.3, no one other than the license steward has the right to modify or
+publish new versions of this License. Each version will be given a
+distinguishing version number.
+
+10.2. Effect of New Versions
+
+You may distribute the Covered Software under the terms of the version
+of the License under which You originally received the Covered Software,
+or under the terms of any subsequent version published by the license
+steward.
+
+10.3. Modified Versions
+
+If you create software not governed by this License, and you want to
+create a new license for such software, you may create and use a
+modified version of this License if you rename the license and remove
+any references to the name of the license steward (except to note that
+such modified license differs from this License).
+
+10.4. Distributing Source Code Form that is Incompatible With Secondary
+Licenses
+
+If You choose to distribute Source Code Form that is Incompatible With
+Secondary Licenses under the terms of this version of the License, the
+notice described in Exhibit B of this License must be attached.
+
+Exhibit A - Source Code Form License Notice
+-------------------------------------------
+
+  This Source Code Form is subject to the terms of the Mozilla Public
+  License, v. 2.0. If a copy of the MPL was not distributed with this
+  file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+If it is not possible or desirable to put the notice in a particular
+file, then You may include the notice in a location (such as a LICENSE
+file in a relevant directory) where a recipient would be likely to look
+for such a notice.
+
+You may add additional accurate notices of copyright ownership.
+
+Exhibit B - "Incompatible With Secondary Licenses" Notice
+---------------------------------------------------------
+
+  This Source Code Form is "Incompatible With Secondary Licenses", as
+  defined by the Mozilla Public License, v. 2.0.
